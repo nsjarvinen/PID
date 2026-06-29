@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-fem
+matplotlib
+reportlab
+pillow
